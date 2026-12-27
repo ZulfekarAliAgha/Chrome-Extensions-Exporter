@@ -152,3 +152,23 @@ VERSION: v0.79 by Zulali 12/12/2026
 ### 📝 Changelog
 
 - v0.79 (12/12/2026): Initial baseline release.
+
+---
+
+## 🖥️ Screenshots
+
+![](./Chrome%20Extensions%20Exporter%20v0.79%20%5BExporter%5D.png)
+
+> **1. Start Prompt (`Exporter.cmd`):** Detects the active target directory (`Extensions_1` / `Extensions_2` or live Chrome profile) and prompts for confirmation before starting the export.
+
+<br>
+
+![](./Chrome%20Extensions%20Exporter%20v0.79%20%5BExporter%5D%20Success.png)
+
+> **2. Completed (`Exporter.cmd`):** Displays live saving progress for all audited extensions, generates the dated HTML launchpad, and confirms `Export completed successfully.`
+
+<br>
+
+![](./Chrome_Extensions_Exporter_12_12_2026.html.png)
+
+> **3. Generated HTML Launchpad (`Chrome_Extensions_Exporter_<dd_MM_yyyy>.html`):** Opens the interactive dashboard displaying source counts, winner origin badges, version tags, copyable IDs, and one-click Chrome Web Store links.
